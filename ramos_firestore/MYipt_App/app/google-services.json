@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545316546320",
+    "project_id": "myipt-app",
+    "storage_bucket": "myipt-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545316546320:android:fd54e944756ef376a4e795",
+        "android_client_info": {
+          "package_name": "com.example.myipt_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCy0gRTEAZyn6qncYu4b-cuM4nozRPKr0Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

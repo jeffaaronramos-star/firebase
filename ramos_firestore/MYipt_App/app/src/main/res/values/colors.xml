@@ -1,0 +1,13 @@
+
+<resources>
+    <!-- Dark Navy Theme Palette -->
+    <color name="bg_dark">#0A1628</color>
+    <color name="card_dark">#132238</color>
+    <color name="primary_blue">#1D56C6</color>
+    <color name="accent_gold">#F5B014</color>
+    <color name="accent_red">#DC2638</color>
+    <color name="accent_green">#4ADE80</color>
+    <color name="text_light">#F8FAFC</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="white">#FFFFFF</color>
+</resources>
